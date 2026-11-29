@@ -65,7 +65,7 @@
 
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
 
-    body { background-color: var(--bg-color); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+    html, body { background-color: var(--bg-color); color: var(--text); line-height: 1.6; overflow-x: clip; max-width: 100%; }
 
     header {
       display: flex; justify-content: space-between; align-items: center; gap: 16px;
@@ -167,15 +167,16 @@
     }
 
     @media (max-width: 760px) {
-      header { padding: 12px 18px; }
-      .logo { font-size: 1.15rem; }
-      .logo-mark { width: 24px; height: 24px; }
-      nav { gap: 10px; }
-      nav a { margin-left: 0; font-size: 0.9rem; display: none; }
-      nav a.cta { display: inline-block; background: var(--accent); color: #0b0d10 !important; padding: 7px 14px; border-radius: 8px; font-weight: 700; }
+      header { padding: 10px 14px; gap: 8px; }
+      .logo { font-size: 1.05rem; gap: 7px; }
+      .logo-mark { width: 22px; height: 22px; }
+      nav { gap: 8px; }
+      nav a { margin-left: 0; font-size: 0.85rem; display: none; }
+      nav a.cta { display: inline-block; background: var(--accent); color: #0b0d10 !important; padding: 6px 11px; border-radius: 8px; font-weight: 700; }
       .lang-switch { margin-left: 0; }
-      .lang-btn { padding: 4px 8px; font-size: 0.78rem; }
-      .section { padding: 60px 20px; }
+      .lang-btn { padding: 4px 7px; font-size: 0.76rem; }
+      .section { padding: 60px 18px; }
+      .grid, .showcase { grid-template-columns: 1fr; }
       .hero { padding-top: 110px; }
       .hero h1 { font-size: 2.1rem; }
       .hero p { font-size: 1rem; }
@@ -411,7 +412,7 @@
   <p data-i18n="download.desc">Скачай Kubik Launcher и начни играть по‑новому.</p>
   <a href="KubikLauncher.exe" class="btn" download data-i18n="download.btn">Скачать лаунчер</a>
   <p class="download-meta" data-i18n="download.meta">Версия 1.5.0 · Windows 10/11 (64 бит) · 10 МБ · Бесплатно</p>
-  <p class="download-meta" style="font-size: 0.78rem; opacity: 0.7;">SHA‑256: <code style="background: #0e1116; border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; font-size: 0.95em;">5f179a9763670bdad7d266a1b2689b25b69e83086840beff7b34be1e6e526968</code></p>
+  <p class="download-meta" style="font-size: 0.78rem; opacity: 0.7; max-width: 100%; padding: 0 8px;">SHA‑256: <code style="background: #0e1116; border: 1px solid var(--border); border-radius: 4px; padding: 2px 6px; font-size: 0.92em; word-break: break-all; overflow-wrap: anywhere; display: inline-block; max-width: 100%;">5f179a9763670bdad7d266a1b2689b25b69e83086840beff7b34be1e6e526968</code></p>
 </section>
 
 <footer>
